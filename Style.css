@@ -1,0 +1,306 @@
+*{   
+margin:0;  
+padding:0;  
+box-sizing:border-box;
+} 
+nav{  
+    color:white ;   
+display:flex;   
+justify-content:space-between;   
+align-items:center;   
+padding:15px 30px;
+} 
+
+nav{
+    background: #222;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+
+nav a{
+    color:lightgreen;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover{
+    color:pink;
+}
+ul{  
+list-style:none;  
+display:flex; 
+gap:20px; 
+} 
+a{
+color:white;
+text-decoration:none;
+}
+button{
+padding:5px 10px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+a:hover{
+color:lightgreen;
+ }
+ html{
+    scroll-behavior: smooth;
+}
+
+ /* Home Section */
+#home{
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f4f4f4;
+}
+#home{
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+
+
+/* Profile Image */
+#home img{
+    width: 180px;
+    height: 180px;                               
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+#home{
+    background: linear-gradient(to right, #8eeeb4, #bae1a3);
+    color:black;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/* Name */
+#home h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* Profession */
+#home h3{
+    font-size: 24px;
+    color:black;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+#home p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* About Section */
+#about{
+    padding: 80px 20px;
+    background-color: rgba(255, 255, 255, 0.034);
+    text-align: center;
+     background: linear-gradient(to right, rgb(235, 115, 235), darkgray);
+}
+
+/* About Heading */
+#about h2{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+/* About Paragraph */
+#about p{
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Skills Section */
+#skills{
+    padding: 80px 20px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+.skill{
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+     background: linear-gradient(to right, aqua, yellow);
+}
+
+/* Skills Heading */
+#skills h2{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+/* Skills Container */
+.skills-box{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Skill Box */
+.skill{
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.skill:hover{
+    transform: scale(1.1);
+    background-color: black;
+}
+.skill:hover{
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+
+/* Education Section */
+#education{
+    padding: 80px 20px;
+    background-color: white;
+    text-align: center;
+    background: linear-gradient(to right, rgb(235, 115, 235), darkgray);
+}
+
+.education-box{
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Education Heading */
+#education h2{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+/* Education Card */
+.education-box{
+    background-color: #f4f4f4;
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+.education-box:hover{
+    transform: translateY(-10px);
+    transition: 0.3s;
+     background: linear-gradient(to right, rgb(235, 79, 201),pink);
+    
+}
+
+/* Hover Effect */
+.education-box:hover{
+    transform: translateY(-5px);
+    background-color: black;
+}
+
+/* College Name */
+.education-box h3{
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+.education-box p{
+    margin: 5px 0;
+}
+
+/* Contact Section */
+#contact{
+    padding: 80px 20px;
+    background-color: #181616;
+    text-align: center;
+    background: linear-gradient(to right, #8eeeb4, #bae1a3);
+}
+
+
+/* Contact Heading */
+#contact h2{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* Contact Paragraph */
+#contact p{
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* Form */
+form{
+    width: 60%;
+    margin: auto;
+}
+
+/* Input and Textarea */
+form input,
+form textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Textarea Height */
+form textarea{
+    height: 120px;
+}
+
+/* Button */
+form button{
+    background-color: black;
+    color: lightgreen;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button Hover Effect */
+form button:hover{
+    background-color: black;
+    color: pink;
+}
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .skills-box{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .education-box,
+    form{
+        width: 90%;
+    }
+}
